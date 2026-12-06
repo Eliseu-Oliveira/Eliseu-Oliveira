@@ -11,4 +11,4 @@ em back-end e testes.
 - [Bioo Finanças](https://github.com/Eliseu-Oliveira/bioohubs) — aplicativo de finanças pessoais com controle de parcelas e testes para cálculos em centavos.
 - [Site da nutricionista Isabella Sales](https://github.com/Eliseu-Oliveira/Nutricionista-Isabela) — site em React que reúne serviços, perguntas frequentes e contato.
 
--[LinkedIn](https://www.linkedin.com/in/eliseu-germano/)
+[LinkedIn](https://www.linkedin.com/in/eliseu-germano/)
