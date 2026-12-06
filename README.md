@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, sou Eliseu Germano 👋
 
-<!--
-**Eliseu-Oliveira/Eliseu-Oliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Sistemas de Informação em Uberlândia, MG. Trabalho na área
+de produção industrial e estou em transição para desenvolvimento de software.
+Desenvolvo projetos com JavaScript e React e estou aprofundando meus estudos
+em back-end e testes.
 
-Here are some ideas to get you started:
+## Conheça meu trabalho
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Galeria de projetos](https://eliseugermanooliveira.netlify.app/projects) — conheça os projetos e acesse o código de cada um.
+- [Bioo Finanças](https://github.com/Eliseu-Oliveira/bioohubs) — aplicativo de finanças pessoais com controle de parcelas e testes para cálculos em centavos.
+- [Site da nutricionista Isabella Sales](https://github.com/Eliseu-Oliveira/Nutricionista-Isabela) — site em React que reúne serviços, perguntas frequentes e contato.
+
+[LinkedIn](https://www.linkedin.com/in/eliseu-germano/)
